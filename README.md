@@ -8,7 +8,9 @@
 
 Time-series forecasting in R · Auto ARIMA · Prophet · rolling-window validation
 
-[Portfolio](https://basant-kumar.netlify.app/) · [GitHub profile](https://github.com/basant-kumarr)
+[Case study](https://basant-kumar.netlify.app/sales-demand-forecasting.html) · [Portfolio](https://basant-kumar.netlify.app/) · [GitHub profile](https://github.com/basant-kumarr)
+
+> **Repository status:** documentation only. This write-up describes the method and the qualitative findings; the dataset, the R code and the error tables are not published, and no licence is granted for reuse.
 
 ---
 
